@@ -1,60 +1,53 @@
-design @app/design3/page.tsx use this website link for reference
-https://www.amplemarket.com/
+design @app/design6/page.tsx use this website link for reference
+https://www.8returns.com/en
 
 clone the ui homepage
 
 use their design.md 
-# Amplemarket — Style Reference
-> Subtle dynamism on a crisp canvas
+# 8returns — Style Reference
+> Dark canvas, vibrant product spotlight. A precise, focused digital workspace.
 
 **Theme:** light
 
-Amplemarket presents a high-tech sales platform aesthetic using a predominantly neutral palette punctuated by dynamic, soft-edged gradients. The visual system balances strong, clean typography with subtle, layered surface treatments, and sparse, vibrant background accents that suggest energy and movement. Interactive elements are clearly defined, often contrasting crisp type against dark fills or light backgrounds. The overall impression is one of restrained power and sophisticated utility.
+8returns presents a high-contrast interface with a dark, commanding hero offset by clean, bright content sections. The visual style balances product-focused professionalism with interactive vibrancy, primarily through a luminous green accent. Surfaces are subtly rounded, and components maintain a lightweight yet distinct presence, fostering an approachable user experience within a data-intensive domain. The system employs structured layouts with generous spacing to clarify complex information while maintaining visual order.
 
 ## Colors
 
 | Name | Value | Role |
 |------|-------|------|
-| Midnight Ink | `#111111` | Primary text, icon fills, dominant backgrounds on dark sections, heavy borders |
-| Canvas White | `#ffffff` | Primary page background, light surface backgrounds, text on dark sections, subtle borders |
-| Surface Charcoal | `#272625` | Elevated card backgrounds, input backgrounds |
-| Muted Ash | `#6d6c6b` | Secondary text, subtle borders, inactive states |
-| Whisper Gray | `#f4f3ef` | Subtle background panels, light hover states |
-| Light Taupe | `#ecebea` | Ghost button backgrounds, subtle surface variations |
-| Phoenix Orange | `radial-gradient(386.06% 162.79% at -13.1926% -17.1008%, rgb(232, 64, 13) 0%, rgb(255, 238, 216) 26.1559%, rgb(208, 178, 255) 84.1533%)` | Accent for dynamic backgrounds and gradients, pillar highlights; Decorative background graphic, giving sections a vibrant, flowing feel |
-| Cyan Glow | `radial-gradient(80.17% 109.2% at 52.1169% 62.5363%, rgb(208, 178, 255) 0%, rgb(198, 236, 233) 35.282%, rgb(153, 255, 249) 96.5565%)` | Accent for dynamic backgrounds and gradients, pillar highlights; Decorative background graphic, providing a cool counterpart to warmer gradient tones |
-| Deep Indigo | `#10054d` | Distinct element coloring, primary button text on light backgrounds |
-| Petal Pink | `#ffd7f0` | Soft accent cards, decorative background elements |
-| Mint Green | `#b7efb2` | Soft accent cards, decorative background elements |
-| Canary Yellow | `#ffef99` | Soft accent cards, decorative background elements |
-| Subtle Lavender | `#e2ddfd` | Soft accent cards, decorative background elements |
-| Midnight Violet | `#2e2460` | Violet state accent for badges, validation surfaces, and short status labels. Do not promote it to the primary CTA color |
-| Engagement Gold | `#fbc768` | Yellow wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
-| LeadGen Red | `#e16540` | Orange wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
-| Intelligence Blue | `#328efa` | Blue wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
-| Deliver Green | `#47d096` | Green wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
+| Midnight Ink | `linear-gradient(135deg, rgb(5, 25, 35) 0%, rgb(10, 42, 56) 100%)` | Primary background for commanding sections (hero, footer), prominent text, and dark button fills. Also used for dark borders to define structure; Subtle background gradient primarily in dark sections, adding atmospheric depth |
+| Lagoon Teal | `radial-gradient(80% 80%, rgb(0, 102, 112) 0%, rgb(0, 72, 83) 50%, rgb(0, 56, 64) 100%)` | Background for product screenshots/cards, adding a muted blue-green depth; Background gradient for product cards or specific visual elements, enriching the brand's blue-green palette |
+| Spring Green | `#cfff69` | Primary action background, key interactive elements, and accent for highlights. Provides a vivid, energetic contrast |
+| Vivid Violet | `linear-gradient(135deg, rgb(98, 137, 255) 0%, rgb(74, 111, 224) 100%)` | Used for specific decorative fills and contextual text, offering an alternative accent hue; Decorative gradient for specific accent elements, providing a vibrant, slightly dimensional feel |
+| Paper White | `#ffffff` | Main canvas background for light theme sections, prominent text on dark backgrounds, and ghost button borders/text |
+| Deep Space | `#000000` | Footer background and specific dark button fills for deep contrast |
+| Light Smoke | `#eef0f2` | Subtle background for light sections and card surfaces, providing a near-white canvas with a touch of texture |
+| Silver Mist | `#bfbfbf` | Supportive background for elevated cards, adding a faint neutral layer |
+| Lead Gray | `#525252` | Muted body text, helper text, and secondary icon colors |
+| Platinum Hue | `#e0e0e0` | Fine borders and separators, providing subtle visual division |
+| Deep Iris | `#1e3039` | Darker shade for borders, hinting at more subtle structure than Midnight Ink |
+| Starlight | `#c8d4e0` | Elevated card backgrounds, offering a slightly cool, luminous surface |
 
 ## Typography
 
-### Labil Grotesk Variable — Primary typeface for all text elements. The variable font allows for fine-tuned expression across headers and body copy, giving a consistent, modern, and precise feel. The distinct letter-spacing adjustments, particularly negative tracking for larger sizes, create a sharp, intentional rhythm for headlines.
-- **Substitute:** Inter
-- **Weights:** 400, 500, 700, 900
-- **Sizes:** 8px, 10px, 12px, 14px, 16px, 20px, 24px, 28px, 36px, 44px, 56px, 84px
-- **Line height:** 0.80, 1.00, 1.10, 1.20, 1.30
-- **Letter spacing:** -0.0500em at 84px, -0.0400em at 56px, -0.0300em at 44px, -0.0200em at 36px, -0.0170em at 28px, -0.0110em at 24px, -0.0100em at 20px, normal at 16px, 0.0250em at 14px, 0.0300em at 12px
-- **OpenType features:** `"ss02", "ss01"`
+### roobert — Primary typeface for all UI and content. Its geometric yet approachable sans-serif style provides clarity and a modern, technical feel. A wide range of weights supports a clear typographic hierarchy.
+- **Substitute:** system-ui, sans-serif
+- **Weights:** 400, 500, 600, 700
+- **Sizes:** 10px, 11px, 13px, 14px, 16px, 18px, 20px, 22px, 26px, 48px, 56px, 60px, 64px
+- **Line height:** 1.07, 1.16, 1.23, 1.24, 1.25, 1.27, 1.38, 1.40, 1.43, 1.44, 1.45, 1.50, 1.54, 1.56, 1.63
+- **Letter spacing:** Ranges from 0.005em for smaller text up to 0.036em for very small elements, emphasizing a clean, open read.
 
 ### Type Scale
 
 | Role | Size | Line Height | Letter Spacing |
 |------|------|-------------|----------------|
-| caption | 10px | 1 | 0.3px |
-| body | 14px | 1.3 | 0.25px |
-| subheading | 20px | 1.1 | -0.2px |
-| heading-sm | 24px | 1.1 | -0.26px |
-| heading | 28px | 1.1 | -0.48px |
-| heading-lg | 44px | 1.1 | -1.32px |
-| display | 56px | 1 | -2.24px |
+| caption | 10px | 1.5 | 0.36px |
+| body | 14px | 1.54 | 0.05px |
+| body-lg | 18px | 1.5 | — |
+| subheading | 22px | 1.27 | — |
+| heading | 48px | 1.16 | — |
+| heading-lg | 56px | 1.07 | — |
+| display | 64px | 1.07 | — |
 
 ## Spacing & Layout
 
@@ -62,170 +55,156 @@ Amplemarket presents a high-tech sales platform aesthetic using a predominantly 
 
 **Density:** comfortable
 
-- **Section gap:** 56px
-- **Card padding:** 20px
-- **Element gap:** 8px
+- **Section gap:** 24px
+- **Card padding:** 32px
+- **Element gap:** 4px
 
 ### Border Radius
 
-- **cards:** 12px
-- **icons:** 12px
-- **badges:** 12px
-- **images:** 12px
-- **inputs:** 12px
-- **buttons:** 8px
+- **cards:** 16px
+- **input:** 6px
+- **buttons:** 32px
+- **default:** 16px
 
 ## Components
 
-### Primary Filled Button - Dark
-**Role:** Call to action button for primary actions.
+### Primary Action Button (Filled)
+**Role:** Core call-to-action button for initiating key actions.
 
-Solid Midnight Ink background, Canvas White text. Rounded corners at 8px radius. Padding: 12px vertical, 16px horizontal. Font set to 'Labil Grotesk Variable', weight 500, size based on context (e.g., 16px).
+Background: Spring Green (#cfff69), Text: Midnight Ink (#051923), Radius: 32px, Padding: 12px vertical, 20px horizontal. Uses roobert font.
 
-### Default Button - Light
-**Role:** Secondary action button, standard interactive element.
+### Dark Action Button (Filled)
+**Role:** Alternative call-to-action for dark sections, offering strong contrast.
 
-Solid Canvas White background, Deep Indigo text. Rounded corners at 8px radius. Padding: 12px vertical, 16px horizontal. Font set to 'Labil Grotesk Variable', weight 500.
+Background: Deep Space (#000000), Text: Paper White (#ffffff), Radius: 32px, Padding: 12px vertical, 20px horizontal. Uses roobert font.
 
-### Ghost Button
-**Role:** Tertiary actions, navigation items, or subtle interactive elements.
+### Ghost Button (Dark Text)
+**Role:** Secondary action button, typically for navigation or less critical actions.
 
-Transparent background, Muted Ash text when inactive, Canvas White on dark backgrounds. Rounded corners at 8px radius. Padding: 12px vertical, 16px horizontal, or 6px vertical, 14px horizontal for smaller instances. No visible border.
+Background: transparent, Text: Midnight Ink (#051923), Border: 1px solid Midnight Ink (#051923), Radius: 0px, Padding: 0px. Uses roobert font.
 
-### Card - Elevated Light
-**Role:** Container for featured content, testimonials, or key information.
+### Ghost Button (Light Text)
+**Role:** Secondary action button on dark backgrounds, offering a subtle interactive element.
 
-Canvas White background with a subtle shadow (rgba(17, 17, 17, 0.02) 0px -6px 6px 0px, rgba(17, 17, 17, 0.01) 0px -23px 9px 0px). Rounded corners at 12px radius. Content padding is 20px.
+Background: transparent, Text: Paper White (#ffffff), Border: 1px solid Paper White (#ffffff), Radius: 0px, Padding: 8px vertical, 12px horizontal. Uses roobert font.
 
-### Card - Client Logo
-**Role:** Container for client logos with light background.
+### Product Display Card (Lagoon Teal)
+**Role:** Card for showcasing product screenshots or specific feature blocks.
 
-Whisper Gray background, no shadow. Rounded corners at 12px radius. Internal padding 16px vertical, 20px horizontal.
+Background: Lagoon Teal (#004853), Radius: 16px, Box Shadow: none, Padding: 0px.
 
-### Card - Accent Colored
-**Role:** Decorative cards using brand or accent colors.
+### Neutral Content Card (Light Smoke)
+**Role:** Standard card for general content separation on light backgrounds.
 
-Backgrounds in Petal Pink, Mint Green, Canary Yellow, or Subtle Lavender. No shadow. Rounded corners at 12px. Padding is implicitly driven by content.
+Background: Light Smoke (#eef0f2), Radius: 16px, Box Shadow: none, Padding: 48px.
 
-### Input Field - Light
-**Role:** Standard user input field on light backgrounds.
+### Testimonial Card
+**Role:** Elevated card for testimonials or user-generated content.
 
-Canvas White background, Midnight Ink text. Border in rgba(17, 17, 17, 0.08). Rounded corners at 12px. Padding: 0px vertical, 16px horizontal.
+Background: Paper White (#ffffff), Radius: 16px, Box Shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px, Padding: 0px.
 
-### Input Field - Dark
-**Role:** Standard user input field on dark backgrounds.
+### Interactive List Item Card
+**Role:** Card for interactive list items, often seen in product UI simulations.
 
-Midnight Violet background, Canvas White text. Border in rgba(255, 255, 255, 0.08). Rounded corners at 12px. Padding: 0px vertical, 16px horizontal.
+Background: Silver Mist (#bfbfbf), Radius: 0px, Box Shadow: none, Padding: 0px.
 
 ### Navigation Link
-**Role:** Primary navigation items in the header.
+**Role:** Top-level navigation items in headers.
 
-Ghost button styling with Muted Ash text. No explicit background or border. Tight spacing suitable for navigation menus. Padding 6px vertical, 14px horizontal.
-
-### Info Badge - Inline
-**Role:** Small, informative labels appearing within content.
-
-Surface Charcoal background with Canvas White text. Rounded corners at 12px. Tight padding: 8px vertical, 10px horizontal. Font size 12px.
+Text: Midnight Ink (#051923), no explicit background, no radius, no padding in typical header usage.
 
 ## Do's and Don'ts
 
 ### Do
-- Use Labil Grotesk Variable with specific letter-spacing adjustments: larger text sizes from 20px up should have negative tracking, while smaller body text (14px, 12px) uses positive tracking to maintain readability.
-- Prioritize Canvas White (#ffffff) for dominant page backgrounds and Midnight Ink (#111111) for primary text, creating high contrast.
-- Apply 12px border radius to most containers: cards, inputs, and selected interactive elements, with 8px reserved for primary buttons and nav items.
-- Intersperse sections with vibrant, soft-edged radial gradients (`Dynamic Energy Gradient 1` and `Dynamic Energy Gradient 2`) to introduce visual dynamism.
-- When creating cards for features or client logos, use Whisper Gray (#f4f3ef) backgrounds to subtly differentiate them from the main canvas.
-- Apply default elementGap of 8px for tight spacing between components, increasing to 20px for cardPadding and 56px for sectionGap to establish clear visual hierarchy.
-- Utilize the pillar highlight colors (Engagement Gold, LeadGen Red, Intelligence Blue, Deliver Green) for small, functional accents such as icons or tags related to their respective categories.
+- Prioritize Midnight Ink (#051923) for dark backgrounds and primary textual content, especially headlines.
+- Use Spring Green (#cfff69) exclusively for primary calls-to-action and key interactive highlights, never for large content blocks.
+- Maintain a clear visual hierarchy with Roobert font, utilizing various weights to distinguish headings from body text.
+- Apply 32px border-radius consistently to all prominent buttons and 16px to cards for a cohesive, friendly feel.
+- Ensure generous spacing, with 24px section gaps and 4px element gaps, to maintain content readability and comfortable density.
+- Utilize Paper White (#ffffff) and Light Smoke (#eef0f2) for backgrounds in light content sections, providing visual breathing room.
+- Employ ghost buttons with 0px radius where secondary actions are needed, using either Midnight Ink or Paper White for text and border depending on the background.
 
 ### Don't
-- Avoid using bright, saturated colors for large background areas unless they are part of a soft-edged gradient effect.
-- Do not use generic system fonts; always specify 'Labil Grotesk Variable' to maintain brand consistency.
-- Do not add heavy or opaque shadows; elevation should be subtle, employing diluted rgba(17, 17, 17, 0.02-0.05) values.
-- Do not vary border radius arbitrarily; stick to 12px for cards/inputs and 8px for buttons/nav to maintain a consistent visual language.
-- Do not use default browser blue for links; all links should use Midnight Ink text color or Canvas White on dark backgrounds, with explicit hover states.
-- Do not use outline buttons for primary calls to action; reserve solid fill buttons (Primary Filled Button - Dark) for clear actionable items.
-- Do not clutter layouts; maintain comfortable spacing with an 8px base unit and larger gaps for sections to provide breathing room.
+- Avoid using Spring Green (#cfff69) as a general decorative color or for extensive text, as it should signal interactivity.
+- Do not deviate from the Roobert font family; consistency across all text elements is critical for brand recognition.
+- Refrain from introducing new border radii; stick to the established 32px for buttons and 16px for cards.
+- Do not place large blocks of text in Midnight Ink (#051923) on Paper White (#ffffff) backgrounds; use Lead Gray (#525252) for body copy on light surfaces.
+- Avoid overly bold or decorative shadows beyond the defined card shadow, as the system relies on subtle elevation.
+- Do not use saturated colors for borders, with the exception of the Spring Green (#cfff69) accent color for specific interactive states.
+- Do not introduce gradients other than Twilight Gradient, Oceanic Gradient, or Skybound Gradient, and only for their defined atmospheric or accent roles.
 
 ## Elevation
 
-- **Card - Elevated Light:** `rgba(17, 17, 17, 0.02) 0px -6px 6px 0px, rgba(17, 17, 17, 0.01) 0px -23px 9px 0px`
-- **Header/Floating Elements:** `rgba(17, 17, 17, 0.05) 0px 0px 1px 0px, rgba(17, 17, 17, 0.04) 1px 1px 1px 0px, rgba(17, 17, 17, 0.03) 2px 3px 2px 0px, rgba(17, 17, 17, 0.01) 4px 4px 2px 0px`
-- **Button/Interactive Element:** `rgba(17, 17, 17, 0.04) 0px 1px 2px 0px, rgba(17, 17, 17, 0.04) 0px 4px 8px 0px`
+- **Card:** `rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px`
+- **Pop-up/Modal (larger):** `rgba(0, 0, 0, 0.25) 0px 25px 50px -12px`
 
 ## Surfaces
 
-- **Canvas White** (`#ffffff`) — Primary page background layer, providing a clean neutral base.
-- **Whisper Gray** (`#f4f3ef`) — Slightly elevated background for content sections or client logo grids, adding subtle depth.
-- **Surface Charcoal** (`#272625`) — Background for secondary containers like input fields on dark themes, or informational badges, providing distinct contrast.
+- **Light Smoke Canvas** (`#eef0f2`) — Primary background for most light content sections, providing a soft, almost white base.
+- **Paper White Card** (`#ffffff`) — Default background for cards and elevated content blocks, slightly brighter than the canvas.
+- **Silver Mist Card** (`#bfbfbf`) — Background for subtle, interactive list item cards within a product UI.
+- **Lagoon Teal Product Showcase** (`#004853`) — Distinct, darker surface for embedded product visuals, creating a focused display area.
 
 ## Imagery
 
-Amplemarket utilizes a mix of abstract generative graphics, technical line-art illustrations, and product-focused images. The abstract graphics are soft, blurred radial gradients that introduce vibrant color and movement, often appearing as background elements. Illustrations are minimalist, outlined, and depict technological concepts (e.g., a rocket-powered box). Photography, if present, is primarily product screenshots or tight crops focused on UI elements, lacking human subjects or lifestyle contexts. Icons are outlined, lightweight, and mono-color, typically Midnight Ink or Canvas White. Imagery serves both decorative ambient roles and explanatory functions, highlighting features or conveying a technological mood. The density of imagery is balanced, with large key visuals followed by more text-dominant sections, but images always feel contained and intentional.
+This site uses a mix of visually rich elements. Photography features tightly cropped product shots on pure white or subtle minimalist backgrounds, focusing on the product itself with a clean, high-key treatment. For testimonials and social proof, candid lifestyle photography with a natural, unposed feel is used, often within rounded cards. Illustrations are not prominent. Icons are minimal, typically outlined and monochrome, with an apparent stroke weight, serving functional roles rather than decorative. Product screenshots are integral, often presented within a Lagoon Teal (#004853) masked card container to simulate in-app experiences. Imagery serves both decorative atmosphere in hero sections and explanatory content within feature blocks, with a text-dominant layout giving imagery specific, contained roles.
 
 ## Layout
 
-The page primarily uses a max-width contained layout for core content, centered on the screen. The hero section is full-bleed, featuring a centered headline and input area over an atmospheric, diffused gradient background. Sections maintain a consistent vertical rhythm, with generous section gaps. Content is arranged in alternating patterns, often a large visual/gradient followed by a section with a grid of 2-3 column cards or alternating text-left/image-right blocks. The navigation is a sticky top bar, appearing slightly elevated (subtle shadow) and centered with functional 'Open app' and 'Get free trial' buttons.
+The page adheres to a max-width contained layout, likely around 1200px, with content centered. The hero section is full-bleed and dark, featuring a large, centered headline over a background that often includes product UI simulations. Subsequent sections alternate between light (#eef0f2) and Paper White (#ffffff) backgrounds, creating a clear visual rhythm. Content is generally arranged in two-column text and image sections, sometimes reversing order. Feature blocks often consolidate into 3-column card grids. There's a generous vertical spacing between sections, contributing to a comfortable density. Navigation is a sticky top bar with clearly defined links and two action buttons on the right.
 
 ## Similar Brands
 
-- **Anthropic** — Shares a sophisticated AI-focused aesthetic, balancing minimal UI with subtle gradient accents and crisp typography.
-- **Linear** — Similar approach to clean, functional UI, emphasizing typography and subtle surface differentiation on a light theme.
-- **Vercel** — Combines a dark background for brand elements with light content areas, utilizing strong typography and measured spacing.
-- **Paddle** — Uses a blend of strong dark backgrounds with contrasting light elements and a clear, modern typographic hierarchy, often featuring soft, abstract background visual effects.
+- **Stripe** — Shares a sophisticated, data-driven feel with a clean, high-contrast interface and strong typographic hierarchy.
+- **Linear** — Exhibits a similar dark hero section contrasting with lighter content areas, and focused interactive elements.
+- **RudderStack** — Utilizes a balanced approach of dark and light sections for product-focused content, with clear accent colors for actions.
+- **Amplitude** — Features a similar dedication to precise, professional typography and layout to communicate complex information effectively.
 
-# Amplemarket — Style Reference
-> Subtle dynamism on a crisp canvas
+# 8returns — Style Reference
+> Dark canvas, vibrant product spotlight. A precise, focused digital workspace.
 
 **Theme:** light
 
-Amplemarket presents a high-tech sales platform aesthetic using a predominantly neutral palette punctuated by dynamic, soft-edged gradients. The visual system balances strong, clean typography with subtle, layered surface treatments, and sparse, vibrant background accents that suggest energy and movement. Interactive elements are clearly defined, often contrasting crisp type against dark fills or light backgrounds. The overall impression is one of restrained power and sophisticated utility.
+8returns presents a high-contrast interface with a dark, commanding hero offset by clean, bright content sections. The visual style balances product-focused professionalism with interactive vibrancy, primarily through a luminous green accent. Surfaces are subtly rounded, and components maintain a lightweight yet distinct presence, fostering an approachable user experience within a data-intensive domain. The system employs structured layouts with generous spacing to clarify complex information while maintaining visual order.
 
 ## Tokens — Colors
 
 | Name | Value | Token | Role |
 |------|-------|-------|------|
-| Midnight Ink | `#111111` | `--color-midnight-ink` | Primary text, icon fills, dominant backgrounds on dark sections, heavy borders |
-| Canvas White | `#ffffff` | `--color-canvas-white` | Primary page background, light surface backgrounds, text on dark sections, subtle borders |
-| Surface Charcoal | `#272625` | `--color-surface-charcoal` | Elevated card backgrounds, input backgrounds |
-| Muted Ash | `#6d6c6b` | `--color-muted-ash` | Secondary text, subtle borders, inactive states |
-| Whisper Gray | `#f4f3ef` | `--color-whisper-gray` | Subtle background panels, light hover states |
-| Light Taupe | `#ecebea` | `--color-light-taupe` | Ghost button backgrounds, subtle surface variations |
-| Phoenix Orange | `radial-gradient(386.06% 162.79% at -13.1926% -17.1008%, rgb(232, 64, 13) 0%, rgb(255, 238, 216) 26.1559%, rgb(208, 178, 255) 84.1533%)` | `--color-phoenix-orange` | Accent for dynamic backgrounds and gradients, pillar highlights; Decorative background graphic, giving sections a vibrant, flowing feel |
-| Cyan Glow | `radial-gradient(80.17% 109.2% at 52.1169% 62.5363%, rgb(208, 178, 255) 0%, rgb(198, 236, 233) 35.282%, rgb(153, 255, 249) 96.5565%)` | `--color-cyan-glow` | Accent for dynamic backgrounds and gradients, pillar highlights; Decorative background graphic, providing a cool counterpart to warmer gradient tones |
-| Deep Indigo | `#10054d` | `--color-deep-indigo` | Distinct element coloring, primary button text on light backgrounds |
-| Petal Pink | `#ffd7f0` | `--color-petal-pink` | Soft accent cards, decorative background elements |
-| Mint Green | `#b7efb2` | `--color-mint-green` | Soft accent cards, decorative background elements |
-| Canary Yellow | `#ffef99` | `--color-canary-yellow` | Soft accent cards, decorative background elements |
-| Subtle Lavender | `#e2ddfd` | `--color-subtle-lavender` | Soft accent cards, decorative background elements |
-| Midnight Violet | `#2e2460` | `--color-midnight-violet` | Violet state accent for badges, validation surfaces, and short status labels. Do not promote it to the primary CTA color |
-| Engagement Gold | `#fbc768` | `--color-engagement-gold` | Yellow wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
-| LeadGen Red | `#e16540` | `--color-leadgen-red` | Orange wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
-| Intelligence Blue | `#328efa` | `--color-intelligence-blue` | Blue wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
-| Deliver Green | `#47d096` | `--color-deliver-green` | Green wash for highlight backgrounds, decorative bands, and soft emphasis behind content. Use as a supporting accent, not as a status color |
+| Midnight Ink | `linear-gradient(135deg, rgb(5, 25, 35) 0%, rgb(10, 42, 56) 100%)` | `--color-midnight-ink` | Primary background for commanding sections (hero, footer), prominent text, and dark button fills. Also used for dark borders to define structure; Subtle background gradient primarily in dark sections, adding atmospheric depth |
+| Lagoon Teal | `radial-gradient(80% 80%, rgb(0, 102, 112) 0%, rgb(0, 72, 83) 50%, rgb(0, 56, 64) 100%)` | `--color-lagoon-teal` | Background for product screenshots/cards, adding a muted blue-green depth; Background gradient for product cards or specific visual elements, enriching the brand's blue-green palette |
+| Spring Green | `#cfff69` | `--color-spring-green` | Primary action background, key interactive elements, and accent for highlights. Provides a vivid, energetic contrast |
+| Vivid Violet | `linear-gradient(135deg, rgb(98, 137, 255) 0%, rgb(74, 111, 224) 100%)` | `--color-vivid-violet` | Used for specific decorative fills and contextual text, offering an alternative accent hue; Decorative gradient for specific accent elements, providing a vibrant, slightly dimensional feel |
+| Paper White | `#ffffff` | `--color-paper-white` | Main canvas background for light theme sections, prominent text on dark backgrounds, and ghost button borders/text |
+| Deep Space | `#000000` | `--color-deep-space` | Footer background and specific dark button fills for deep contrast |
+| Light Smoke | `#eef0f2` | `--color-light-smoke` | Subtle background for light sections and card surfaces, providing a near-white canvas with a touch of texture |
+| Silver Mist | `#bfbfbf` | `--color-silver-mist` | Supportive background for elevated cards, adding a faint neutral layer |
+| Lead Gray | `#525252` | `--color-lead-gray` | Muted body text, helper text, and secondary icon colors |
+| Platinum Hue | `#e0e0e0` | `--color-platinum-hue` | Fine borders and separators, providing subtle visual division |
+| Deep Iris | `#1e3039` | `--color-deep-iris` | Darker shade for borders, hinting at more subtle structure than Midnight Ink |
+| Starlight | `#c8d4e0` | `--color-starlight` | Elevated card backgrounds, offering a slightly cool, luminous surface |
 
 ## Tokens — Typography
 
-### Labil Grotesk Variable — Primary typeface for all text elements. The variable font allows for fine-tuned expression across headers and body copy, giving a consistent, modern, and precise feel. The distinct letter-spacing adjustments, particularly negative tracking for larger sizes, create a sharp, intentional rhythm for headlines. · `--font-labil-grotesk-variable`
-- **Substitute:** Inter
-- **Weights:** 400, 500, 700, 900
-- **Sizes:** 8px, 10px, 12px, 14px, 16px, 20px, 24px, 28px, 36px, 44px, 56px, 84px
-- **Line height:** 0.80, 1.00, 1.10, 1.20, 1.30
-- **Letter spacing:** -0.0500em at 84px, -0.0400em at 56px, -0.0300em at 44px, -0.0200em at 36px, -0.0170em at 28px, -0.0110em at 24px, -0.0100em at 20px, normal at 16px, 0.0250em at 14px, 0.0300em at 12px
-- **OpenType features:** `"ss02", "ss01"`
-- **Role:** Primary typeface for all text elements. The variable font allows for fine-tuned expression across headers and body copy, giving a consistent, modern, and precise feel. The distinct letter-spacing adjustments, particularly negative tracking for larger sizes, create a sharp, intentional rhythm for headlines.
+### roobert — Primary typeface for all UI and content. Its geometric yet approachable sans-serif style provides clarity and a modern, technical feel. A wide range of weights supports a clear typographic hierarchy. · `--font-roobert`
+- **Substitute:** system-ui, sans-serif
+- **Weights:** 400, 500, 600, 700
+- **Sizes:** 10px, 11px, 13px, 14px, 16px, 18px, 20px, 22px, 26px, 48px, 56px, 60px, 64px
+- **Line height:** 1.07, 1.16, 1.23, 1.24, 1.25, 1.27, 1.38, 1.40, 1.43, 1.44, 1.45, 1.50, 1.54, 1.56, 1.63
+- **Letter spacing:** Ranges from 0.005em for smaller text up to 0.036em for very small elements, emphasizing a clean, open read.
+- **Role:** Primary typeface for all UI and content. Its geometric yet approachable sans-serif style provides clarity and a modern, technical feel. A wide range of weights supports a clear typographic hierarchy.
 
 ### Type Scale
 
 | Role | Size | Line Height | Letter Spacing | Token |
 |------|------|-------------|----------------|-------|
-| caption | 10px | 1 | 0.3px | `--text-caption` |
-| body | 14px | 1.3 | 0.25px | `--text-body` |
-| subheading | 20px | 1.1 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.1 | -0.26px | `--text-heading-sm` |
-| heading | 28px | 1.1 | -0.48px | `--text-heading` |
-| heading-lg | 44px | 1.1 | -1.32px | `--text-heading-lg` |
-| display | 56px | 1 | -2.24px | `--text-display` |
+| caption | 10px | 1.5 | 0.36px | `--text-caption` |
+| body | 14px | 1.54 | 0.05px | `--text-body` |
+| body-lg | 18px | 1.5 | — | `--text-body-lg` |
+| subheading | 22px | 1.27 | — | `--text-subheading` |
+| heading | 48px | 1.16 | — | `--text-heading` |
+| heading-lg | 56px | 1.07 | — | `--text-heading-lg` |
+| display | 64px | 1.07 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -243,158 +222,148 @@ Amplemarket presents a high-tech sales platform aesthetic using a predominantly 
 | 16 | 16px | `--spacing-16` |
 | 20 | 20px | `--spacing-20` |
 | 24 | 24px | `--spacing-24` |
-| 28 | 28px | `--spacing-28` |
-| 36 | 36px | `--spacing-36` |
+| 32 | 32px | `--spacing-32` |
 | 40 | 40px | `--spacing-40` |
-| 44 | 44px | `--spacing-44` |
 | 48 | 48px | `--spacing-48` |
-| 56 | 56px | `--spacing-56` |
-| 84 | 84px | `--spacing-84` |
-| 100 | 100px | `--spacing-100` |
-| 112 | 112px | `--spacing-112` |
-| 144 | 144px | `--spacing-144` |
+| 64 | 64px | `--spacing-64` |
+| 96 | 96px | `--spacing-96` |
+| 120 | 120px | `--spacing-120` |
+| 128 | 128px | `--spacing-128` |
+| 160 | 160px | `--spacing-160` |
 
 ### Border Radius
 
 | Element | Value |
 |---------|-------|
-| cards | 12px |
-| icons | 12px |
-| badges | 12px |
-| images | 12px |
-| inputs | 12px |
-| buttons | 8px |
+| cards | 16px |
+| input | 6px |
+| buttons | 32px |
+| default | 16px |
 
 ### Shadows
 
 | Name | Value | Token |
 |------|-------|-------|
-| subtle | `rgba(17, 17, 17, 0.05) 0px 0px 0px 1px inset` | `--shadow-subtle` |
-| xl | `rgba(17, 17, 17, 0.12) 0px 26px 60px -6px, rgba(17, 17, 1...` | `--shadow-xl` |
-| sm | `rgba(17, 17, 17, 0.02) 0px -6px 6px 0px, rgba(17, 17, 17,...` | `--shadow-sm` |
-| subtle-2 | `rgba(17, 17, 17, 0.05) 0px 0px 1px 0px, rgba(17, 17, 17, ...` | `--shadow-subtle-2` |
-| xl-2 | `rgba(25, 34, 35, 0.12) 0px 26px 60px -6px, rgba(25, 34, 3...` | `--shadow-xl-2` |
-| subtle-3 | `rgba(17, 17, 17, 0.04) 0px 1px 2px 0px, rgba(17, 17, 17, ...` | `--shadow-subtle-3` |
+| xl | `rgba(0, 0, 0, 0.25) 0px 25px 50px -12px` | `--shadow-xl` |
+| subtle | `rgba(0, 0, 0, 0.07) 0px 1px 2px 0px` | `--shadow-subtle` |
+| subtle-2 | `rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0...` | `--shadow-subtle-2` |
 
 ### Layout
 
-- **Section gap:** 56px
-- **Card padding:** 20px
-- **Element gap:** 8px
+- **Section gap:** 24px
+- **Card padding:** 32px
+- **Element gap:** 4px
 
 ## Components
 
-### Primary Filled Button - Dark
-**Role:** Call to action button for primary actions.
+### Primary Action Button (Filled)
+**Role:** Core call-to-action button for initiating key actions.
 
-Solid Midnight Ink background, Canvas White text. Rounded corners at 8px radius. Padding: 12px vertical, 16px horizontal. Font set to 'Labil Grotesk Variable', weight 500, size based on context (e.g., 16px).
+Background: Spring Green (#cfff69), Text: Midnight Ink (#051923), Radius: 32px, Padding: 12px vertical, 20px horizontal. Uses roobert font.
 
-### Default Button - Light
-**Role:** Secondary action button, standard interactive element.
+### Dark Action Button (Filled)
+**Role:** Alternative call-to-action for dark sections, offering strong contrast.
 
-Solid Canvas White background, Deep Indigo text. Rounded corners at 8px radius. Padding: 12px vertical, 16px horizontal. Font set to 'Labil Grotesk Variable', weight 500.
+Background: Deep Space (#000000), Text: Paper White (#ffffff), Radius: 32px, Padding: 12px vertical, 20px horizontal. Uses roobert font.
 
-### Ghost Button
-**Role:** Tertiary actions, navigation items, or subtle interactive elements.
+### Ghost Button (Dark Text)
+**Role:** Secondary action button, typically for navigation or less critical actions.
 
-Transparent background, Muted Ash text when inactive, Canvas White on dark backgrounds. Rounded corners at 8px radius. Padding: 12px vertical, 16px horizontal, or 6px vertical, 14px horizontal for smaller instances. No visible border.
+Background: transparent, Text: Midnight Ink (#051923), Border: 1px solid Midnight Ink (#051923), Radius: 0px, Padding: 0px. Uses roobert font.
 
-### Card - Elevated Light
-**Role:** Container for featured content, testimonials, or key information.
+### Ghost Button (Light Text)
+**Role:** Secondary action button on dark backgrounds, offering a subtle interactive element.
 
-Canvas White background with a subtle shadow (rgba(17, 17, 17, 0.02) 0px -6px 6px 0px, rgba(17, 17, 17, 0.01) 0px -23px 9px 0px). Rounded corners at 12px radius. Content padding is 20px.
+Background: transparent, Text: Paper White (#ffffff), Border: 1px solid Paper White (#ffffff), Radius: 0px, Padding: 8px vertical, 12px horizontal. Uses roobert font.
 
-### Card - Client Logo
-**Role:** Container for client logos with light background.
+### Product Display Card (Lagoon Teal)
+**Role:** Card for showcasing product screenshots or specific feature blocks.
 
-Whisper Gray background, no shadow. Rounded corners at 12px radius. Internal padding 16px vertical, 20px horizontal.
+Background: Lagoon Teal (#004853), Radius: 16px, Box Shadow: none, Padding: 0px.
 
-### Card - Accent Colored
-**Role:** Decorative cards using brand or accent colors.
+### Neutral Content Card (Light Smoke)
+**Role:** Standard card for general content separation on light backgrounds.
 
-Backgrounds in Petal Pink, Mint Green, Canary Yellow, or Subtle Lavender. No shadow. Rounded corners at 12px. Padding is implicitly driven by content.
+Background: Light Smoke (#eef0f2), Radius: 16px, Box Shadow: none, Padding: 48px.
 
-### Input Field - Light
-**Role:** Standard user input field on light backgrounds.
+### Testimonial Card
+**Role:** Elevated card for testimonials or user-generated content.
 
-Canvas White background, Midnight Ink text. Border in rgba(17, 17, 17, 0.08). Rounded corners at 12px. Padding: 0px vertical, 16px horizontal.
+Background: Paper White (#ffffff), Radius: 16px, Box Shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px, Padding: 0px.
 
-### Input Field - Dark
-**Role:** Standard user input field on dark backgrounds.
+### Interactive List Item Card
+**Role:** Card for interactive list items, often seen in product UI simulations.
 
-Midnight Violet background, Canvas White text. Border in rgba(255, 255, 255, 0.08). Rounded corners at 12px. Padding: 0px vertical, 16px horizontal.
+Background: Silver Mist (#bfbfbf), Radius: 0px, Box Shadow: none, Padding: 0px.
 
 ### Navigation Link
-**Role:** Primary navigation items in the header.
+**Role:** Top-level navigation items in headers.
 
-Ghost button styling with Muted Ash text. No explicit background or border. Tight spacing suitable for navigation menus. Padding 6px vertical, 14px horizontal.
-
-### Info Badge - Inline
-**Role:** Small, informative labels appearing within content.
-
-Surface Charcoal background with Canvas White text. Rounded corners at 12px. Tight padding: 8px vertical, 10px horizontal. Font size 12px.
+Text: Midnight Ink (#051923), no explicit background, no radius, no padding in typical header usage.
 
 ## Do's and Don'ts
 
 ### Do
-- Use Labil Grotesk Variable with specific letter-spacing adjustments: larger text sizes from 20px up should have negative tracking, while smaller body text (14px, 12px) uses positive tracking to maintain readability.
-- Prioritize Canvas White (#ffffff) for dominant page backgrounds and Midnight Ink (#111111) for primary text, creating high contrast.
-- Apply 12px border radius to most containers: cards, inputs, and selected interactive elements, with 8px reserved for primary buttons and nav items.
-- Intersperse sections with vibrant, soft-edged radial gradients (`Dynamic Energy Gradient 1` and `Dynamic Energy Gradient 2`) to introduce visual dynamism.
-- When creating cards for features or client logos, use Whisper Gray (#f4f3ef) backgrounds to subtly differentiate them from the main canvas.
-- Apply default elementGap of 8px for tight spacing between components, increasing to 20px for cardPadding and 56px for sectionGap to establish clear visual hierarchy.
-- Utilize the pillar highlight colors (Engagement Gold, LeadGen Red, Intelligence Blue, Deliver Green) for small, functional accents such as icons or tags related to their respective categories.
+- Prioritize Midnight Ink (#051923) for dark backgrounds and primary textual content, especially headlines.
+- Use Spring Green (#cfff69) exclusively for primary calls-to-action and key interactive highlights, never for large content blocks.
+- Maintain a clear visual hierarchy with Roobert font, utilizing various weights to distinguish headings from body text.
+- Apply 32px border-radius consistently to all prominent buttons and 16px to cards for a cohesive, friendly feel.
+- Ensure generous spacing, with 24px section gaps and 4px element gaps, to maintain content readability and comfortable density.
+- Utilize Paper White (#ffffff) and Light Smoke (#eef0f2) for backgrounds in light content sections, providing visual breathing room.
+- Employ ghost buttons with 0px radius where secondary actions are needed, using either Midnight Ink or Paper White for text and border depending on the background.
 
 ### Don't
-- Avoid using bright, saturated colors for large background areas unless they are part of a soft-edged gradient effect.
-- Do not use generic system fonts; always specify 'Labil Grotesk Variable' to maintain brand consistency.
-- Do not add heavy or opaque shadows; elevation should be subtle, employing diluted rgba(17, 17, 17, 0.02-0.05) values.
-- Do not vary border radius arbitrarily; stick to 12px for cards/inputs and 8px for buttons/nav to maintain a consistent visual language.
-- Do not use default browser blue for links; all links should use Midnight Ink text color or Canvas White on dark backgrounds, with explicit hover states.
-- Do not use outline buttons for primary calls to action; reserve solid fill buttons (Primary Filled Button - Dark) for clear actionable items.
-- Do not clutter layouts; maintain comfortable spacing with an 8px base unit and larger gaps for sections to provide breathing room.
+- Avoid using Spring Green (#cfff69) as a general decorative color or for extensive text, as it should signal interactivity.
+- Do not deviate from the Roobert font family; consistency across all text elements is critical for brand recognition.
+- Refrain from introducing new border radii; stick to the established 32px for buttons and 16px for cards.
+- Do not place large blocks of text in Midnight Ink (#051923) on Paper White (#ffffff) backgrounds; use Lead Gray (#525252) for body copy on light surfaces.
+- Avoid overly bold or decorative shadows beyond the defined card shadow, as the system relies on subtle elevation.
+- Do not use saturated colors for borders, with the exception of the Spring Green (#cfff69) accent color for specific interactive states.
+- Do not introduce gradients other than Twilight Gradient, Oceanic Gradient, or Skybound Gradient, and only for their defined atmospheric or accent roles.
 
 ## Surfaces
 
 | Level | Name | Value | Purpose |
 |-------|------|-------|---------|
-| 0 | Canvas White | `#ffffff` | Primary page background layer, providing a clean neutral base. |
-| 1 | Whisper Gray | `#f4f3ef` | Slightly elevated background for content sections or client logo grids, adding subtle depth. |
-| 2 | Surface Charcoal | `#272625` | Background for secondary containers like input fields on dark themes, or informational badges, providing distinct contrast. |
+| 0 | Light Smoke Canvas | `#eef0f2` | Primary background for most light content sections, providing a soft, almost white base. |
+| 1 | Paper White Card | `#ffffff` | Default background for cards and elevated content blocks, slightly brighter than the canvas. |
+| 2 | Silver Mist Card | `#bfbfbf` | Background for subtle, interactive list item cards within a product UI. |
+| 3 | Lagoon Teal Product Showcase | `#004853` | Distinct, darker surface for embedded product visuals, creating a focused display area. |
 
 ## Elevation
 
-- **Card - Elevated Light:** `rgba(17, 17, 17, 0.02) 0px -6px 6px 0px, rgba(17, 17, 17, 0.01) 0px -23px 9px 0px`
-- **Header/Floating Elements:** `rgba(17, 17, 17, 0.05) 0px 0px 1px 0px, rgba(17, 17, 17, 0.04) 1px 1px 1px 0px, rgba(17, 17, 17, 0.03) 2px 3px 2px 0px, rgba(17, 17, 17, 0.01) 4px 4px 2px 0px`
-- **Button/Interactive Element:** `rgba(17, 17, 17, 0.04) 0px 1px 2px 0px, rgba(17, 17, 17, 0.04) 0px 4px 8px 0px`
+- **Card:** `rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px`
+- **Pop-up/Modal (larger):** `rgba(0, 0, 0, 0.25) 0px 25px 50px -12px`
 
 ## Imagery
 
-Amplemarket utilizes a mix of abstract generative graphics, technical line-art illustrations, and product-focused images. The abstract graphics are soft, blurred radial gradients that introduce vibrant color and movement, often appearing as background elements. Illustrations are minimalist, outlined, and depict technological concepts (e.g., a rocket-powered box). Photography, if present, is primarily product screenshots or tight crops focused on UI elements, lacking human subjects or lifestyle contexts. Icons are outlined, lightweight, and mono-color, typically Midnight Ink or Canvas White. Imagery serves both decorative ambient roles and explanatory functions, highlighting features or conveying a technological mood. The density of imagery is balanced, with large key visuals followed by more text-dominant sections, but images always feel contained and intentional.
+This site uses a mix of visually rich elements. Photography features tightly cropped product shots on pure white or subtle minimalist backgrounds, focusing on the product itself with a clean, high-key treatment. For testimonials and social proof, candid lifestyle photography with a natural, unposed feel is used, often within rounded cards. Illustrations are not prominent. Icons are minimal, typically outlined and monochrome, with an apparent stroke weight, serving functional roles rather than decorative. Product screenshots are integral, often presented within a Lagoon Teal (#004853) masked card container to simulate in-app experiences. Imagery serves both decorative atmosphere in hero sections and explanatory content within feature blocks, with a text-dominant layout giving imagery specific, contained roles.
 
 ## Layout
 
-The page primarily uses a max-width contained layout for core content, centered on the screen. The hero section is full-bleed, featuring a centered headline and input area over an atmospheric, diffused gradient background. Sections maintain a consistent vertical rhythm, with generous section gaps. Content is arranged in alternating patterns, often a large visual/gradient followed by a section with a grid of 2-3 column cards or alternating text-left/image-right blocks. The navigation is a sticky top bar, appearing slightly elevated (subtle shadow) and centered with functional 'Open app' and 'Get free trial' buttons.
+The page adheres to a max-width contained layout, likely around 1200px, with content centered. The hero section is full-bleed and dark, featuring a large, centered headline over a background that often includes product UI simulations. Subsequent sections alternate between light (#eef0f2) and Paper White (#ffffff) backgrounds, creating a clear visual rhythm. Content is generally arranged in two-column text and image sections, sometimes reversing order. Feature blocks often consolidate into 3-column card grids. There's a generous vertical spacing between sections, contributing to a comfortable density. Navigation is a sticky top bar with clearly defined links and two action buttons on the right.
 
 ## Agent Prompt Guide
 
-### Quick Color Reference
-- text: #111111
-- background: #ffffff
-- border: #11111114 (Midnight Ink at 8% opacity)
-- accent: #e8400d
-- primary action: no distinct CTA color
+Quick Color Reference: 
+- Text: #051923 (Midnight Ink)
+- Background: #eef0f2 (Light Smoke)
+- Border: #e0e0e0 (Platinum Hue)
+- Accent: #6289ff (Vivid Violet)
+- primary action: #cfff69 (filled action)
 
-### 3-5 Example Component Prompts
-No distinct primary action color was observed; use the extracted neutral button treatments instead of inventing a filled CTA color.
-2. Design a 3-column client logo grid. Each cell is a Card - Client Logo (#f4f3ef background, 12px radius, 20px internal padding), containing a client logo image and Muted Ash (#6d6c6b) text 'Migrated off Apollo'. The grid should have 24px column and row gaps.
+Example Component Prompts:
+- Create a hero call-to-action button: '#cfff69' background, '#051923' text, 32px radius, '12px 20px' padding, `roobert` font weight `700` and size `16px`.
+- Create a dark ghost button for navigation: transparent background, '#ffffff' text, 0px radius, 1px solid '#ffffff' border, '8px 12px' padding, `roobert` font weight `400` and size `14px`.
+- Create a standard content card: '#ffffff' background, 16px radius, `rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px` shadow, '48px' padding.
+- Create an input field: '#ffffff' background, 6px radius, 1px solid '#e0e0e0' border, `roobert` font weight `400` and size `16px` for text and placeholder, text color '#051923', placeholder color '#a1a1aa'.
 
 ## Similar Brands
 
-- **Anthropic** — Shares a sophisticated AI-focused aesthetic, balancing minimal UI with subtle gradient accents and crisp typography.
-- **Linear** — Similar approach to clean, functional UI, emphasizing typography and subtle surface differentiation on a light theme.
-- **Vercel** — Combines a dark background for brand elements with light content areas, utilizing strong typography and measured spacing.
-- **Paddle** — Uses a blend of strong dark backgrounds with contrasting light elements and a clear, modern typographic hierarchy, often featuring soft, abstract background visual effects.
+- **Stripe** — Shares a sophisticated, data-driven feel with a clean, high-contrast interface and strong typographic hierarchy.
+- **Linear** — Exhibits a similar dark hero section contrasting with lighter content areas, and focused interactive elements.
+- **RudderStack** — Utilizes a balanced approach of dark and light sections for product-focused content, with clear accent colors for actions.
+- **Amplitude** — Features a similar dedication to precise, professional typography and layout to communicate complex information effectively.
 
 ## Quick Start
 
@@ -403,58 +372,48 @@ No distinct primary action color was observed; use the extracted neutral button 
 ```css
 :root {
   /* Colors */
-  --color-midnight-ink: #111111;
-  --color-canvas-white: #ffffff;
-  --color-surface-charcoal: #272625;
-  --color-muted-ash: #6d6c6b;
-  --color-whisper-gray: #f4f3ef;
-  --color-light-taupe: #ecebea;
-  --color-phoenix-orange: #e8400d;
-  --gradient-phoenix-orange: radial-gradient(386.06% 162.79% at -13.1926% -17.1008%, rgb(232, 64, 13) 0%, rgb(255, 238, 216) 26.1559%, rgb(208, 178, 255) 84.1533%);
-  --color-cyan-glow: #99fff9;
-  --gradient-cyan-glow: radial-gradient(80.17% 109.2% at 52.1169% 62.5363%, rgb(208, 178, 255) 0%, rgb(198, 236, 233) 35.282%, rgb(153, 255, 249) 96.5565%);
-  --color-deep-indigo: #10054d;
-  --color-petal-pink: #ffd7f0;
-  --color-mint-green: #b7efb2;
-  --color-canary-yellow: #ffef99;
-  --color-subtle-lavender: #e2ddfd;
-  --color-midnight-violet: #2e2460;
-  --color-engagement-gold: #fbc768;
-  --color-leadgen-red: #e16540;
-  --color-intelligence-blue: #328efa;
-  --color-deliver-green: #47d096;
+  --color-midnight-ink: #051923;
+  --gradient-midnight-ink: linear-gradient(135deg, rgb(5, 25, 35) 0%, rgb(10, 42, 56) 100%);
+  --color-lagoon-teal: #004853;
+  --gradient-lagoon-teal: radial-gradient(80% 80%, rgb(0, 102, 112) 0%, rgb(0, 72, 83) 50%, rgb(0, 56, 64) 100%);
+  --color-spring-green: #cfff69;
+  --color-vivid-violet: #6289ff;
+  --gradient-vivid-violet: linear-gradient(135deg, rgb(98, 137, 255) 0%, rgb(74, 111, 224) 100%);
+  --color-paper-white: #ffffff;
+  --color-deep-space: #000000;
+  --color-light-smoke: #eef0f2;
+  --color-silver-mist: #bfbfbf;
+  --color-lead-gray: #525252;
+  --color-platinum-hue: #e0e0e0;
+  --color-deep-iris: #1e3039;
+  --color-starlight: #c8d4e0;
 
   /* Typography — Font Families */
-  --font-labil-grotesk-variable: 'Labil Grotesk Variable', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-roobert: 'roobert', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   /* Typography — Scale */
   --text-caption: 10px;
-  --leading-caption: 1;
-  --tracking-caption: 0.3px;
+  --leading-caption: 1.5;
+  --tracking-caption: 0.36px;
   --text-body: 14px;
-  --leading-body: 1.3;
-  --tracking-body: 0.25px;
-  --text-subheading: 20px;
-  --leading-subheading: 1.1;
-  --tracking-subheading: -0.2px;
-  --text-heading-sm: 24px;
-  --leading-heading-sm: 1.1;
-  --tracking-heading-sm: -0.26px;
-  --text-heading: 28px;
-  --leading-heading: 1.1;
-  --tracking-heading: -0.48px;
-  --text-heading-lg: 44px;
-  --leading-heading-lg: 1.1;
-  --tracking-heading-lg: -1.32px;
-  --text-display: 56px;
-  --leading-display: 1;
-  --tracking-display: -2.24px;
+  --leading-body: 1.54;
+  --tracking-body: 0.05px;
+  --text-body-lg: 18px;
+  --leading-body-lg: 1.5;
+  --text-subheading: 22px;
+  --leading-subheading: 1.27;
+  --text-heading: 48px;
+  --leading-heading: 1.16;
+  --text-heading-lg: 56px;
+  --leading-heading-lg: 1.07;
+  --text-display: 64px;
+  --leading-display: 1.07;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
   --font-weight-medium: 500;
+  --font-weight-semibold: 600;
   --font-weight-bold: 700;
-  --font-weight-black: 900;
 
   /* Spacing */
   --spacing-unit: 4px;
@@ -464,48 +423,45 @@ No distinct primary action color was observed; use the extracted neutral button 
   --spacing-16: 16px;
   --spacing-20: 20px;
   --spacing-24: 24px;
-  --spacing-28: 28px;
-  --spacing-36: 36px;
+  --spacing-32: 32px;
   --spacing-40: 40px;
-  --spacing-44: 44px;
   --spacing-48: 48px;
-  --spacing-56: 56px;
-  --spacing-84: 84px;
-  --spacing-100: 100px;
-  --spacing-112: 112px;
-  --spacing-144: 144px;
+  --spacing-64: 64px;
+  --spacing-96: 96px;
+  --spacing-120: 120px;
+  --spacing-128: 128px;
+  --spacing-160: 160px;
 
   /* Layout */
-  --section-gap: 56px;
-  --card-padding: 20px;
-  --element-gap: 8px;
+  --section-gap: 24px;
+  --card-padding: 32px;
+  --element-gap: 4px;
 
   /* Border Radius */
-  --radius-md: 4px;
-  --radius-lg: 8px;
+  --radius-sm: 1px;
+  --radius-md: 6px;
   --radius-xl: 12px;
   --radius-2xl: 16px;
+  --radius-2xl-2: 20px;
+  --radius-3xl: 24px;
+  --radius-3xl-2: 32px;
 
   /* Named Radii */
-  --radius-cards: 12px;
-  --radius-icons: 12px;
-  --radius-badges: 12px;
-  --radius-images: 12px;
-  --radius-inputs: 12px;
-  --radius-buttons: 8px;
+  --radius-cards: 16px;
+  --radius-input: 6px;
+  --radius-buttons: 32px;
+  --radius-default: 16px;
 
   /* Shadows */
-  --shadow-subtle: rgba(17, 17, 17, 0.05) 0px 0px 0px 1px inset;
-  --shadow-xl: rgba(17, 17, 17, 0.12) 0px 26px 60px -6px, rgba(17, 17, 17, 0.02) 0px 28px 28px -14px, rgba(17, 17, 17, 0.04) 0px 6px 6px -3px, rgba(17, 17, 17, 0.04) 0px 1px 1px -0.5px;
-  --shadow-sm: rgba(17, 17, 17, 0.02) 0px -6px 6px 0px, rgba(17, 17, 17, 0.01) 0px -23px 9px 0px;
-  --shadow-subtle-2: rgba(17, 17, 17, 0.05) 0px 0px 1px 0px, rgba(17, 17, 17, 0.04) 1px 1px 1px 0px, rgba(17, 17, 17, 0.03) 2px 3px 2px 0px, rgba(17, 17, 17, 0.01) 4px 4px 2px 0px;
-  --shadow-xl-2: rgba(25, 34, 35, 0.12) 0px 26px 60px -6px, rgba(25, 34, 35, 0.02) 0px 28px 28px -14px, rgba(25, 34, 35, 0.04) 0px 6px 6px -3px, rgba(25, 34, 35, 0.04) 0px 1px 1px -0.5px;
-  --shadow-subtle-3: rgba(17, 17, 17, 0.04) 0px 1px 2px 0px, rgba(17, 17, 17, 0.04) 0px 4px 8px 0px, rgba(17, 17, 17, 0.04) 0px 0px 1px 0px, rgba(17, 17, 17, 0.04) 0px 0px 1px 0px;
+  --shadow-xl: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+  --shadow-subtle: rgba(0, 0, 0, 0.07) 0px 1px 2px 0px;
+  --shadow-subtle-2: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
 
   /* Surfaces */
-  --surface-canvas-white: #ffffff;
-  --surface-whisper-gray: #f4f3ef;
-  --surface-surface-charcoal: #272625;
+  --surface-light-smoke-canvas: #eef0f2;
+  --surface-paper-white-card: #ffffff;
+  --surface-silver-mist-card: #bfbfbf;
+  --surface-lagoon-teal-product-showcase: #004853;
 }
 ```
 
@@ -514,50 +470,39 @@ No distinct primary action color was observed; use the extracted neutral button 
 ```css
 @theme {
   /* Colors */
-  --color-midnight-ink: #111111;
-  --color-canvas-white: #ffffff;
-  --color-surface-charcoal: #272625;
-  --color-muted-ash: #6d6c6b;
-  --color-whisper-gray: #f4f3ef;
-  --color-light-taupe: #ecebea;
-  --color-phoenix-orange: #e8400d;
-  --color-cyan-glow: #99fff9;
-  --color-deep-indigo: #10054d;
-  --color-petal-pink: #ffd7f0;
-  --color-mint-green: #b7efb2;
-  --color-canary-yellow: #ffef99;
-  --color-subtle-lavender: #e2ddfd;
-  --color-midnight-violet: #2e2460;
-  --color-engagement-gold: #fbc768;
-  --color-leadgen-red: #e16540;
-  --color-intelligence-blue: #328efa;
-  --color-deliver-green: #47d096;
+  --color-midnight-ink: #051923;
+  --color-lagoon-teal: #004853;
+  --color-spring-green: #cfff69;
+  --color-vivid-violet: #6289ff;
+  --color-paper-white: #ffffff;
+  --color-deep-space: #000000;
+  --color-light-smoke: #eef0f2;
+  --color-silver-mist: #bfbfbf;
+  --color-lead-gray: #525252;
+  --color-platinum-hue: #e0e0e0;
+  --color-deep-iris: #1e3039;
+  --color-starlight: #c8d4e0;
 
   /* Typography */
-  --font-labil-grotesk-variable: 'Labil Grotesk Variable', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-roobert: 'roobert', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   /* Typography — Scale */
   --text-caption: 10px;
-  --leading-caption: 1;
-  --tracking-caption: 0.3px;
+  --leading-caption: 1.5;
+  --tracking-caption: 0.36px;
   --text-body: 14px;
-  --leading-body: 1.3;
-  --tracking-body: 0.25px;
-  --text-subheading: 20px;
-  --leading-subheading: 1.1;
-  --tracking-subheading: -0.2px;
-  --text-heading-sm: 24px;
-  --leading-heading-sm: 1.1;
-  --tracking-heading-sm: -0.26px;
-  --text-heading: 28px;
-  --leading-heading: 1.1;
-  --tracking-heading: -0.48px;
-  --text-heading-lg: 44px;
-  --leading-heading-lg: 1.1;
-  --tracking-heading-lg: -1.32px;
-  --text-display: 56px;
-  --leading-display: 1;
-  --tracking-display: -2.24px;
+  --leading-body: 1.54;
+  --tracking-body: 0.05px;
+  --text-body-lg: 18px;
+  --leading-body-lg: 1.5;
+  --text-subheading: 22px;
+  --leading-subheading: 1.27;
+  --text-heading: 48px;
+  --leading-heading: 1.16;
+  --text-heading-lg: 56px;
+  --leading-heading-lg: 1.07;
+  --text-display: 64px;
+  --leading-display: 1.07;
 
   /* Spacing */
   --spacing-4: 4px;
@@ -566,29 +511,27 @@ No distinct primary action color was observed; use the extracted neutral button 
   --spacing-16: 16px;
   --spacing-20: 20px;
   --spacing-24: 24px;
-  --spacing-28: 28px;
-  --spacing-36: 36px;
+  --spacing-32: 32px;
   --spacing-40: 40px;
-  --spacing-44: 44px;
   --spacing-48: 48px;
-  --spacing-56: 56px;
-  --spacing-84: 84px;
-  --spacing-100: 100px;
-  --spacing-112: 112px;
-  --spacing-144: 144px;
+  --spacing-64: 64px;
+  --spacing-96: 96px;
+  --spacing-120: 120px;
+  --spacing-128: 128px;
+  --spacing-160: 160px;
 
   /* Border Radius */
-  --radius-md: 4px;
-  --radius-lg: 8px;
+  --radius-sm: 1px;
+  --radius-md: 6px;
   --radius-xl: 12px;
   --radius-2xl: 16px;
+  --radius-2xl-2: 20px;
+  --radius-3xl: 24px;
+  --radius-3xl-2: 32px;
 
   /* Shadows */
-  --shadow-subtle: rgba(17, 17, 17, 0.05) 0px 0px 0px 1px inset;
-  --shadow-xl: rgba(17, 17, 17, 0.12) 0px 26px 60px -6px, rgba(17, 17, 17, 0.02) 0px 28px 28px -14px, rgba(17, 17, 17, 0.04) 0px 6px 6px -3px, rgba(17, 17, 17, 0.04) 0px 1px 1px -0.5px;
-  --shadow-sm: rgba(17, 17, 17, 0.02) 0px -6px 6px 0px, rgba(17, 17, 17, 0.01) 0px -23px 9px 0px;
-  --shadow-subtle-2: rgba(17, 17, 17, 0.05) 0px 0px 1px 0px, rgba(17, 17, 17, 0.04) 1px 1px 1px 0px, rgba(17, 17, 17, 0.03) 2px 3px 2px 0px, rgba(17, 17, 17, 0.01) 4px 4px 2px 0px;
-  --shadow-xl-2: rgba(25, 34, 35, 0.12) 0px 26px 60px -6px, rgba(25, 34, 35, 0.02) 0px 28px 28px -14px, rgba(25, 34, 35, 0.04) 0px 6px 6px -3px, rgba(25, 34, 35, 0.04) 0px 1px 1px -0.5px;
-  --shadow-subtle-3: rgba(17, 17, 17, 0.04) 0px 1px 2px 0px, rgba(17, 17, 17, 0.04) 0px 4px 8px 0px, rgba(17, 17, 17, 0.04) 0px 0px 1px 0px, rgba(17, 17, 17, 0.04) 0px 0px 1px 0px;
+  --shadow-xl: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+  --shadow-subtle: rgba(0, 0, 0, 0.07) 0px 1px 2px 0px;
+  --shadow-subtle-2: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
 }
 ```
