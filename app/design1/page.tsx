@@ -1,49 +1,104 @@
-// app/page.tsx
-import React from "react";
+import AnnouncementBanner from './components/announcement-banner'
+import Navbar from './components/navbar'
+import Hero from './components/hero'
+import LogoBar from './components/logo-bar'
+import TabSection from './components/tab-section'
+import FeatureRow from './components/feature-row'
+import ContentGrid from './components/content-grid'
+import SupportSection from './components/support-section'
+import Footer from './components/footer'
 
-export default function Page() {
+export default function Design1() {
   return (
-    <main className="min-h-screen bg-green-50">
-      {/* Header */}
-      <header className="flex items-center rounded-lg top-5 justify-between px-8 py-4 shadow-sm bg-white">
-        {/* Logo */}
-        <div className="flex items-center space-x-2">
-          <img src="/logo.svg" alt="Logo" className="h-6 w-6" />
-          <span className="text-xl font-semibold text-gray-900">MyWebsite</span>
+    <div className="flex min-h-screen flex-col bg-warm-cream text-near-black font-otsono">
+      <AnnouncementBanner />
+      <Navbar />
+      <main>
+        <Hero />
+        <LogoBar />
+
+        <TabSection />
+
+        <section className="bg-parchment-card w-full">
+          <div className="mx-auto max-w-[1200px] px-6 py-20 space-y-24">
+            <FeatureRow
+              heading="Real-time visibility & actionable insights"
+              body="See every trip, card, and invoice in one place. Get real-time visibility across travel and spend with dashboards that surface the insights that matter most."
+              linkText="Learn more"
+              limeCard
+            />
+            <FeatureRow
+              reversed
+              heading="Flexible policies and approvals"
+              body="Speed up sign-offs and stay on budget with adaptable workflows. Policies are preset so approvals can be automated, keeping compliance at an average of 95%."
+              linkText="Learn more"
+            />
+            <FeatureRow
+              heading="Role-based permissions & controls"
+              body="Set custom roles and permissions for precise control across every trip, card, and invoice. Ensuring the right people can book, spend, and approve."
+              linkText="Learn more"
+            />
+          </div>
+        </section>
+
+        <section className="bg-warm-cream w-full">
+          <div className="mx-auto max-w-[1200px] px-6 py-20 space-y-24">
+            <FeatureRow
+              reversed
+              heading="Seamless integrations"
+              body="Seamlessly connect and integrate with all your favorite HR, finance, security, and workplace apps for even simpler and smarter work travel and spend."
+              linkText="Learn more"
+              imageAspect="aspect-[4/3]"
+            />
+            <FeatureRow
+              heading="Policy-powered Perk Cards"
+              body="Empower teams to spend responsibly. Issue physical, virtual, or lodge cards with built-in policy controls that automatically enforce spend limits."
+              linkText="Learn more"
+              imageAspect="aspect-[4/3]"
+            />
+          </div>
+        </section>
+
+        <div className="bg-electric-lime w-full">
+          <div className="mx-auto max-w-[1200px] px-6 py-12 text-center">
+            <p className="text-base text-near-black">
+              Located in North America? Check out our latest expense management integrations.
+            </p>
+            <a href="#" className="mt-4 inline-flex items-center gap-2 text-base text-near-black border border-near-black rounded-[26px] px-5 py-3.5 hover:opacity-70 transition-opacity">
+              Explore Spend in North America
+            </a>
+          </div>
         </div>
 
-        {/* Navigation */}
-        <nav className="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-800">
-          <a href="/" className="hover:text-blue-600">Home</a>
-          <a href="/about" className="hover:text-blue-600">Emergency Contact</a>
-          <a href="/services" className="hover:text-blue-600">Services</a>
-          <a href="/contact" className="hover:text-blue-600">Contact</a>
-        </nav>
+        <ContentGrid />
+        <SupportSection />
 
-        {/* Buttons */}
-        <div className="flex items-center space-x-3">
-          <a
-            href="/login"
-            className="px-4 py-2 border border-gray-300 rounded-md text-gray-800 hover:bg-gray-100"
-          >
-            Login
-          </a>
-          <a
-            href="/signup"
-            className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700"
-          >
-            Sign Up
-          </a>
-        </div>
-      </header>
-
-      {/* Page Content */}
-      <section className="p-8">
-        <h1 className="text-3xl font-bold">Welcome to MyWebsite</h1>
-        <p className="mt-2 text-gray-600">
-          This is a simple Next.js + Tailwind CSS header example inside page.tsx without using Link.
-        </p>
-      </section>
-    </main>
-  );
+        <section className="bg-near-black w-full">
+          <div className="mx-auto max-w-[1200px] px-6 py-20 text-center">
+            <h2 className="text-heading leading-[1.1] font-medium text-pure-white">
+              Ready to get started?
+            </h2>
+            <p className="mt-4 text-subheading leading-[1.4] text-graphite max-w-xl mx-auto">
+              Join thousands of companies using Perk to simplify travel and spend.
+            </p>
+            <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+              <a
+                href="#"
+                className="inline-flex items-center px-6 py-4 text-base font-medium text-near-black bg-electric-lime border border-near-black rounded-[26px] hover:brightness-95 transition-all"
+              >
+                Book a demo
+              </a>
+              <a
+                href="#"
+                className="inline-flex items-center px-6 py-4 text-base text-pure-white bg-transparent border border-pure-white rounded-[26px] hover:bg-pure-white/10 transition-colors"
+              >
+                Get started
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  )
 }
